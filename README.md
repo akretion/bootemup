@@ -1,3 +1,7 @@
 # Bootemup
 
-This is a work in progress.
+Installation
+
+```
+pipx install https://github.com/akretion/bootemup
+```
