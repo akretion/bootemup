@@ -102,9 +102,9 @@ class Html:
         await self.response.write(value)
 
     async def maybe(self, value, no_interface):
-        if no_interface:
-            # Log to console when interface is disabled
-            print(">", value.decode("utf-8"))
+        #if no_interface:
+        #    # Log to console when interface is disabled
+        #    print(">", value.decode("utf-8"))
 
         await self(no_interface if config["server"]["disable_interface"] else value)
 
