@@ -15,6 +15,7 @@ def create_app():
 
     app.add_routes(
         [
+            web.get("/start", start),
             web.get("/start/{name}", start),
             web.get("/start/{name}/boot", start),
             web.get("/stop/{name}", stop),

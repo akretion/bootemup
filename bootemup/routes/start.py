@@ -13,6 +13,8 @@ async def start(request):
     async with html._page_(full_width=True):
         async with html._code_():
             name = request.match_info.get("name")
+            if not name:
+                name = request.url.host.split('.')[0]
             try:
                 container = await Container.get(name)
             except ValueError as e:
